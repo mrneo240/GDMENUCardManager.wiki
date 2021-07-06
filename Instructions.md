@@ -1,9 +1,9 @@
 # How to setup and use **openMenu**
 
 ### Notes!
-* USA Games should all have boxart, all other regions are currently missing
-  * If any USA region game is missing boxart please file an issue here 
-* synopsis, genre, players, and other meta are currently not implemented
+* NTSC-U (USA) & PAL commercially released retail games should all have Boxart or Metadata, 
+  * If any NTSC-U (USA) or PAL game is missing Boxart or Metadata please file an issue here 
+* NTSC-J (Japan), Homebrew, Indie & Unreleased games currently are not tracked. Effort is ongoing to include them.
 
 ## Instructions
 * Convert your gdemu sd card to using the GDMENU GDI [https://gdemu.wordpress.com/links/](https://gdemu.wordpress.com/links/)
