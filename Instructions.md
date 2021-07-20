@@ -2,8 +2,9 @@
 
 ### Notes!
 * NTSC-U (USA) & PAL commercially released retail games should all have Boxart or Metadata, 
-  * If any NTSC-U (USA) or PAL game is missing Boxart or Metadata please file an issue here 
-* NTSC-J (Japan), Homebrew, Indie & Unreleased games currently are not tracked. Effort is ongoing to include them.
+  * If any NTSC-U (USA) or PAL game is missing Boxart or Metadata please file an issue here: [https://github.com/mrneo240/openmenu/issues](https://github.com/mrneo240/openmenu/issues)
+* NTSC-J (Japan) Games are starting to be included with Boxart and Metadata, if your game is missing file an issue here: [https://github.com/mrneo240/openmenu/issues](https://github.com/mrneo240/openmenu/issues)
+* Homebrew, Indie & Unreleased games currently are not tracked. Effort is ongoing to include them.
 
 ## Instructions
 * Convert your gdemu sd card to using the GDMENU GDI [https://gdemu.wordpress.com/links/](https://gdemu.wordpress.com/links/)
