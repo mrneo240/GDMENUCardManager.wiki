@@ -13,6 +13,6 @@
 * Download and extract the current Latest openMenu Release from either **[Github](https://github.com/mrneo240/openmenu/releases/)** OR **[Mediafire](https://www.mediafire.com/folder/r09mjrs31k6nl/releases)** into where you extracted GDMENUCardManager
   * Ensure BOX.DAT, ICON.DAT, META.DAT are in the **tools/menu_data/** folder
 * Run GDMENUCardManager
-  * Setup your card with GDIs (CDI and anything else are not supported currently, but may work)
+  * Setup your card with GDIs and/or CDIs
   * Save
 * Use your GDEMU Dreamcast as normal
